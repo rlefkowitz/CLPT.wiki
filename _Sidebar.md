@@ -3,5 +3,5 @@
  ## [Home](Home)
  ## [Features](Features)
  ## [Usage/Controls](Usage)
- ## [Plans](Plans
+ ## [Plans](Plans)
  ## [About](About)
